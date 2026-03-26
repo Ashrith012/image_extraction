@@ -1,0 +1,7 @@
+streamlit
+python-dotenv
+paddlepaddle==3.2.2
+paddleocr
+opencv-python
+pillow
+numpy
